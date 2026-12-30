@@ -1,4 +1,10 @@
-# Pipette Procedure Understanding Notes
+# CS555 · Video Understanding
+
+**Repository guide** · This coursework repository includes research notes and one implementation file under `sdls/scripts/`. The notes describe the project scope and proposed work; they are not a set of validated benchmark results. [Other coursework](coursework/) is archived separately.
+
+**仓库说明** · 这里保留了研究笔记和 `sdls/scripts/` 下的一份实现文件。下文的研究设想不代表已验证的实验结果，其他课程文件见[独立归档](coursework/)。
+
+## Pipette Procedure Understanding Notes
 
 This README records my current implementation, findings, and proposed next direction for the pipetting video reasoning task.
 
